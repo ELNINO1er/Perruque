@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide &amp; contact — Belle d'Ivoire Hair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="help">
+<div id="site-header"></div>
+
+<main>
+<section class="page-hero">
+  <nav class="crumbs"><a href="index.html">Accueil</a><span>/</span><b>Aide &amp; contact</b></nav>
+  <h1 class="reveal">Aide &amp; contact</h1>
+  <p class="reveal">Toutes les réponses pour commander, porter et entretenir votre perruque.</p>
+  <div class="help-nav reveal"><a href="#faq">FAQ</a><a href="#livraison">Livraison</a><a href="#retours">Retours</a><a href="#entretien">Entretien</a><a href="#contact-form">Contact</a></div>
+</section>
+
+<section class="help" id="faq">
+  <h2 class="title reveal">Questions fréquentes</h2>
+  <div class="acc faq reveal">
+    <details><summary>Les cheveux sont-ils vraiment 100 % humains ?</summary><div><p>Oui. Toutes nos perruques sont en cheveux humains vierges, cuticules alignées. Vous pouvez les laver, les lisser, les boucler et les colorer comme vos propres cheveux.</p></div></details>
+    <details><summary>Qu'est-ce que la lace HD ?</summary><div><p>C'est une dentelle suisse ultra-fine et transparente qui disparaît sur toutes les carnations. Elle est pré-épilée et prête à être posée, avec ou sans colle.</p></div></details>
+    <details><summary>Comment choisir ma longueur ?</summary><div><p>Consultez le guide des longueurs sur chaque fiche produit. Pour les textures ondulées ou bouclées, comptez 2 à 4 pouces de moins en longueur visible.</p></div></details>
+    <details><summary>Puis-je payer en plusieurs fois ?</summary><div><p>Oui, le paiement en 3 fois sans frais est possible par Wave, Orange Money ou MTN MoMo : un premier versement à la commande, puis deux autres à 15 jours d'intervalle.</p></div></details>
+    <details><summary>Proposez-vous la pose ?</summary><div><p>La pose et le coiffage sont offerts dans notre showroom de Cocody Riviera 3, sur rendez-vous, pour toute perruque achetée chez nous.</p></div></details>
+  </div>
+</section>
+
+<section class="help alt" id="livraison">
+  <h2 class="title reveal">Livraison</h2>
+  <div class="ship-grid">
+    <div class="ship-card reveal"><h3>Abidjan</h3><p class="big">24h</p><p>Cocody, Plateau, Marcory, Yopougon, Abobo, Koumassi, Treichville, Bingerville…</p><b>2 000 FCFA</b></div>
+    <div class="ship-card reveal"><h3>Intérieur du pays</h3><p class="big">1 à 3 jours</p><p>Bouaké, Yamoussoukro, San-Pédro, Korhogo, Daloa, Man, Grand-Bassam…</p><b>3 500 FCFA</b></div>
+    <div class="ship-card reveal hl"><h3>Livraison offerte</h3><p class="big">dès 150 000</p><p>Partout en Côte d'Ivoire, quelle que soit votre commune ou votre ville.</p><b>0 FCFA</b></div>
+  </div>
+</section>
+
+<section class="help" id="retours">
+  <h2 class="title reveal">Retours &amp; échanges</h2>
+  <div class="prose reveal">
+    <p>Vous disposez de <b>7 jours</b> après réception pour nous retourner une perruque qui ne vous convient pas. Elle doit être neuve : non portée, non coupée, non colorée, lace intacte et dans son emballage d'origine.</p>
+    <p>Contactez-nous sur WhatsApp avec votre numéro de commande : nous organisons l'enlèvement à Abidjan et vous proposons un échange ou un avoir sous 48h.</p>
+  </div>
+</section>
+
+<section class="help alt" id="entretien">
+  <h2 class="title reveal">Entretien de la perruque</h2>
+  <div class="care">
+    <div class="care-video reveal">
+      <video id="careVideo" src="assets/video/brushing.mp4" poster="assets/video/brushing.jpg" muted loop playsinline preload="metadata"></video>
+      <button class="film-btn dark" id="careBtn"><span class="ico"></span><span class="txt">Lecture</span></button>
+    </div>
+    <ol class="care-steps">
+      <li class="reveal"><b>Démêlez</b> des pointes vers les racines avec un peigne à dents larges.</li>
+      <li class="reveal"><b>Lavez</b> à l'eau tiède avec un shampoing sans sulfate, sans frotter.</li>
+      <li class="reveal"><b>Hydratez</b> avec un masque 10 minutes, puis rincez à l'eau froide.</li>
+      <li class="reveal"><b>Séchez</b> à l'air libre sur une tête en polystyrène, à l'abri du soleil.</li>
+      <li class="reveal"><b>Coiffez</b> toujours avec un protecteur de chaleur, fer à 180 °C maximum.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="help contact" id="contact-form">
+  <h2 class="title reveal">Nous contacter</h2>
+  <div class="contact-grid">
+    <form class="co-block reveal" id="ctForm" novalidate>
+      <div class="fields">
+        <label>Nom<input name="nom" required placeholder="Votre nom"></label>
+        <label>Téléphone / WhatsApp<input name="tel" required inputmode="tel" placeholder="07 00 00 00 00"></label>
+        <label class="full">Message<textarea name="msg" rows="4" required placeholder="Votre question…"></textarea></label>
+      </div>
+      <p class="form-err" id="ctErr" role="alert"></p>
+      <button class="btn-dark">Envoyer sur WhatsApp</button>
+    </form>
+    <div class="showroom reveal">
+      <h3>Showroom</h3>
+      <p>Cocody Riviera 3, Abidjan<br>Lundi – samedi · 9h – 19h<br>Sur rendez-vous pour la pose</p>
+      <p><a href="https://wa.me/2250700000000" target="_blank" rel="noopener">WhatsApp : +225 07 00 00 00 00</a><br><a href="mailto:contact@belledivoire.ci">contact@belledivoire.ci</a></p>
+      <iframe title="Carte du showroom" loading="lazy" src="https://www.google.com/maps?q=Riviera%203%20Cocody%20Abidjan&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+(() => {
+  const { $ } = BDI;
+  const v = $('#careVideo'), b = $('#careBtn');
+  const sync = () => { b.classList.toggle('paused', v.paused); b.querySelector('.txt').textContent = v.paused ? 'Lecture' : 'Pause'; };
+  b.addEventListener('click', () => v.paused ? v.play().catch(() => {}) : v.pause());
+  v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  // ouvrir la question ciblée et défiler jusqu'à l'ancre au chargement
+  if (location.hash) setTimeout(() => { const t = document.querySelector(location.hash); if (t) t.scrollIntoView({ behavior: 'smooth' }); }, 700);
+  $('#ctForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target.elements, bad = [];
+    if (f.nom.value.trim().length < 2) bad.push(f.nom);
+    if (!/^0\d{9}$/.test(f.tel.value.replace(/[\s.\-]/g, '').replace(/^(\+?225)/, ''))) bad.push(f.tel);
+    if (f.msg.value.trim().length < 5) bad.push(f.msg);
+    document.querySelectorAll('#ctForm .invalid').forEach(x => x.classList.remove('invalid'));
+    if (bad.length) { bad.forEach(x => x.classList.add('invalid')); $('#ctErr').textContent = 'Merci de compléter les champs en rouge (téléphone : 10 chiffres).'; bad[0].focus(); return; }
+    $('#ctErr').textContent = '';
+    const txt = `Bonjour Belle d'Ivoire, je suis ${f.nom.value.trim()} (${f.tel.value.trim()}).\n${f.msg.value.trim()}`;
+    window.open('https://wa.me/2250700000000?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+    BDI.toast('Votre message est prêt dans WhatsApp');
+    e.target.reset();
+  });
+})();
+</script>
+</body>
+</html>

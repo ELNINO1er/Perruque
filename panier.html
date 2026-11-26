@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panier &amp; commande — Belle d'Ivoire Hair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cart">
+<div id="site-header"></div>
+
+<main>
+<section class="page-hero slim">
+  <nav class="crumbs"><a href="index.html">Accueil</a><span>/</span><b>Panier</b></nav>
+  <h1 class="reveal">Votre commande</h1>
+  <ol class="steps reveal"><li class="on">Panier</li><li id="st2">Livraison &amp; paiement</li><li id="st3">Confirmation</li></ol>
+</section>
+
+<section class="checkout" id="checkout">
+  <div class="co-main">
+    <div class="co-block">
+      <h2>Panier</h2>
+      <div id="coItems"></div>
+    </div>
+
+    <form class="co-block" id="coForm" novalidate>
+      <h2>Livraison</h2>
+      <div class="fields">
+        <label>Nom complet<input name="nom" required autocomplete="name" placeholder="Ex. Aïcha Koné"></label>
+        <label>Téléphone<input name="tel" required inputmode="tel" autocomplete="tel" placeholder="07 00 00 00 00"></label>
+        <label class="full">Commune / ville
+          <select name="zone" id="zone" required><option value="">Choisir…</option></select></label>
+        <label class="full">Adresse ou repère<input name="adresse" required placeholder="Ex. Riviera 3, près de la pharmacie…"></label>
+        <label class="full">Note (facultatif)<textarea name="note" rows="2" placeholder="Créneau de livraison, précisions…"></textarea></label>
+      </div>
+
+      <h2>Paiement</h2>
+      <div class="pay-opts">
+        <label><input type="radio" name="pay" value="Wave" checked><span><b class="pay-logo wave">Wave</b>Paiement mobile instantané</span></label>
+        <label><input type="radio" name="pay" value="Orange Money"><span><b class="pay-logo om">Orange Money</b>Code de paiement envoyé par SMS</span></label>
+        <label><input type="radio" name="pay" value="MTN MoMo"><span><b class="pay-logo mtn">MTN MoMo</b>Validation sur votre téléphone</span></label>
+        <label><input type="radio" name="pay" value="Moov Money"><span><b class="pay-logo moov">Moov Money</b>Validation sur votre téléphone</span></label>
+        <label><input type="radio" name="pay" value="Espèces à la livraison"><span><b class="pay-logo cash">À la livraison</b>Espèces ou mobile money au livreur</span></label>
+      </div>
+      <p class="form-err" id="formErr" role="alert"></p>
+    </form>
+  </div>
+
+  <aside class="co-sum">
+    <h2>Récapitulatif</h2>
+    <div class="sum-row"><span>Sous-total</span><b id="sSub"></b></div>
+    <div class="sum-row"><span>Livraison</span><b id="sShip">—</b></div>
+    <div class="promo"><input id="promo" placeholder="Code promo" aria-label="Code promo"><button type="button" id="promoBtn">Appliquer</button></div>
+    <p class="promo-msg" id="promoMsg"></p>
+    <div class="sum-row disc" id="discRow" hidden><span>Réduction</span><b id="sDisc"></b></div>
+    <div class="sum-row total"><span>Total</span><b id="sTot"></b></div>
+    <button class="btn-dark" id="placeOrder" form="coForm" type="submit">Valider la commande</button>
+    <p class="sum-note">Aucun prélèvement en ligne : nous vous contactons sur WhatsApp pour confirmer et vous envoyer la demande de paiement.</p>
+  </aside>
+</section>
+
+<section class="empty-cart" id="emptyCart" hidden>
+  <p>Votre panier est vide.</p>
+  <a href="boutique.html" class="btn-dark inline">Découvrir nos perruques</a>
+</section>
+</main>
+
+<div class="modal" id="confirm" aria-hidden="true">
+  <div class="modal-box center">
+    <div class="check"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+    <h3>Merci <span id="cName"></span> !</h3>
+    <p>Votre commande <b id="cNum"></b> est enregistrée. Envoyez-la-nous sur WhatsApp pour recevoir la demande de paiement <span id="cPay"></span>.</p>
+    <a class="btn-wa" id="cWa" target="_blank" rel="noopener">Envoyer ma commande sur WhatsApp</a>
+    <a href="index.html" class="btn-link">Retour à l'accueil</a>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/checkout.js"></script>
+</body>
+</html>

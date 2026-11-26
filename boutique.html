@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perruques — Belle d'Ivoire Hair</title>
+<meta name="description" content="Toutes nos perruques en cheveux 100 % humains : Body Wave, Bone Straight, Blonde 613, Deep Wave, Bob et Kinky Curly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+
+<main>
+<section class="page-hero">
+  <nav class="crumbs"><a href="index.html">Accueil</a><span>/</span><b id="crumb">Perruques</b></nav>
+  <h1 class="reveal" id="shopTitle">Toutes les perruques</h1>
+  <p class="reveal">Cheveux 100 % humains, lace HD invisible, personnalisées à Abidjan.</p>
+</section>
+
+<section class="shop">
+  <div class="shop-bar">
+    <button class="filter-toggle" id="filterToggle">Filtres <span id="fCount"></span></button>
+    <p class="shop-count" id="shopCount"></p>
+    <label class="sort">Trier par
+      <select id="sort">
+        <option value="pop">Popularité</option>
+        <option value="asc">Prix croissant</option>
+        <option value="desc">Prix décroissant</option>
+        <option value="name">Nom A → Z</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="shop-layout">
+    <aside class="filters" id="filters">
+      <div class="f-head"><h3>Filtres</h3><button id="closeFilters" aria-label="Fermer">✕</button></div>
+      <div class="f-group"><h4>Texture</h4><div class="chips" id="fTexture"></div></div>
+      <div class="f-group"><h4>Couleur</h4><div class="chips colors" id="fColor"></div></div>
+      <div class="f-group"><h4>Budget</h4><div class="chips" id="fPrice">
+        <button data-v="0-150000">Moins de 150 000</button>
+        <button data-v="150000-220000">150 000 – 220 000</button>
+        <button data-v="220000-9999999">Plus de 220 000</button>
+      </div></div>
+      <button class="btn-link" id="resetFilters">Réinitialiser les filtres</button>
+    </aside>
+
+    <div>
+      <div class="products shop-grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <p>Aucune perruque ne correspond à ces filtres.</p>
+        <button class="btn-mini" id="emptyReset">Voir toutes les perruques</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>

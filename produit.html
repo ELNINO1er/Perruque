@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perruque — Belle d'Ivoire Hair</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+
+<main id="pdp">
+  <nav class="crumbs pdp-crumbs"><a href="index.html">Accueil</a><span>/</span><a href="boutique.html">Perruques</a><span>/</span><b id="crumb"></b></nav>
+
+  <section class="pdp">
+    <div class="gallery">
+      <div class="thumbs" id="thumbs"></div>
+      <div class="stage" id="stage">
+        <div class="stage-track" id="track"></div>
+        <button class="g-nav prev" id="gPrev" aria-label="Image précédente">‹</button>
+        <button class="g-nav next" id="gNext" aria-label="Image suivante">›</button>
+        <span class="g-count" id="gCount"></span>
+      </div>
+    </div>
+
+    <div class="info">
+      <span class="badge static" id="pBadge" hidden></span>
+      <h1 id="pName"></h1>
+      <p class="p-tex" id="pTex"></p>
+      <div class="p-price"><b id="pPrice"></b><span id="pSplit"></span></div>
+
+      <div class="opt">
+        <div class="opt-head"><h4>Couleur</h4><span id="cLabel"></span></div>
+        <div class="swatches" id="pColors"></div>
+      </div>
+      <div class="opt">
+        <div class="opt-head"><h4>Longueur</h4><button class="btn-link small" id="guideBtn">Guide des longueurs</button></div>
+        <div class="pills" id="pLengths"></div>
+      </div>
+      <div class="opt">
+        <div class="opt-head"><h4>Densité</h4><span class="hint">Plus la densité est haute, plus la perruque est volumineuse</span></div>
+        <div class="pills" id="pDensity"></div>
+      </div>
+
+      <div class="buy">
+        <div class="qty big"><button id="qMinus" aria-label="Moins">−</button><span id="qVal">1</span><button id="qPlus" aria-label="Plus">+</button></div>
+        <button class="btn-dark add-main" id="addMain">Ajouter au panier</button>
+      </div>
+      <a class="btn-wa" id="waBtn" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+
+      <ul class="assure">
+        <li>Expédiée sous 24h · livraison 24h à Abidjan</li>
+        <li>Paiement Wave, Orange Money, MTN MoMo ou à la livraison</li>
+        <li>Pose et coiffage offerts au showroom de Cocody</li>
+      </ul>
+
+      <div class="acc" id="acc">
+        <details open><summary>Description</summary><div><p id="pDesc"></p></div></details>
+        <details><summary>Caractéristiques</summary><div><ul class="specs" id="pSpecs"></ul></div></details>
+        <details><summary>Livraison &amp; retours</summary><div><p>Abidjan : livraison en 24h (2 000 FCFA, offerte dès 150 000 FCFA). Intérieur du pays : 1 à 3 jours (3 500 FCFA). Retour accepté sous 7 jours si la perruque n'a pas été portée, coupée ni colorée, avec sa lace intacte.</p></div></details>
+        <details><summary>Entretien</summary><div><p>Lavez votre perruque toutes les 10 à 15 utilisations avec un shampoing sans sulfate, appliquez un masque hydratant puis laissez sécher à l'air sur une tête en polystyrène. Utilisez toujours un protecteur de chaleur avant le fer. <a href="aide.html#entretien">Voir notre guide vidéo</a>.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="best related">
+    <h2 class="title reveal">Vous aimerez aussi</h2>
+    <div class="products" id="related"></div>
+  </section>
+</main>
+
+<div class="sticky-buy" id="stickyBuy">
+  <img id="sImg" alt="">
+  <div><b id="sName"></b><small id="sOpts"></small></div>
+  <b class="s-price" id="sPrice"></b>
+  <button class="btn-dark" id="sAdd">Ajouter</button>
+</div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Fermer">✕</button>
+  <button class="g-nav prev" id="lbPrev" aria-label="Précédente">‹</button>
+  <div class="lb-media" id="lbMedia"></div>
+  <button class="g-nav next" id="lbNext" aria-label="Suivante">›</button>
+</div>
+
+<div class="modal" id="guide" aria-hidden="true">
+  <div class="modal-box">
+    <button class="lb-close dark" id="guideClose" aria-label="Fermer">✕</button>
+    <h3>Guide des longueurs</h3>
+    <p>La longueur se mesure du haut du crâne jusqu'aux pointes, cheveux lissés. Pour une texture ondulée ou bouclée, la longueur visible est 2 à 4 pouces plus courte.</p>
+    <table class="guide-t">
+      <tr><th>Longueur</th><th>Tombe au niveau de</th></tr>
+      <tr><td>10 – 12"</td><td>Menton / carré</td></tr>
+      <tr><td>14 – 16"</td><td>Épaules</td></tr>
+      <tr><td>18 – 20"</td><td>Haut du dos</td></tr>
+      <tr><td>22 – 24"</td><td>Milieu du dos</td></tr>
+      <tr><td>26 – 30"</td><td>Bas du dos / taille</td></tr>
+    </table>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/product.js"></script>
+</body>
+</html>
